@@ -1,0 +1,5 @@
+.DS_Store
+.npm-cache/
+.github/modernize/
+agent-hooks/
+*.skill

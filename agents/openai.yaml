@@ -1,0 +1,14 @@
+interface:
+  display_name: As I Like
+  short_description: Plan-first, design-led production development
+  default_prompt: Use $as-i-like to plan and execute this project with my preferred
+    development workflow.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: false
