@@ -1,5 +1,6 @@
 ---
 name: as-i-like
+license: MIT
 description: A plan-first, design-led workflow for building and maintaining software with AI agents, with approval gates. Opt-in only. Use this skill only when the user includes the phrase "set up as I like" (case-insensitive, including within a longer request) or invokes the as-i-like skill by name. Do not use it for ordinary app, feature, refactor, bug-fix or planning requests that do neither.
 ---
 

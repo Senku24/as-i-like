@@ -16,16 +16,22 @@ This is a deliberately thorough process. Even a small bug fix gets a short plan 
 
 ## Install
 
-Claude Code:
+Any supported agent, through the [skills CLI](https://skills.sh):
 
 ```bash
-git clone https://github.com/Senku24/as-i-like.git ~/.claude/skills/as-i-like
+npx skills add Senku24/as-i-like
 ```
 
-Codex:
+GitHub CLI:
 
 ```bash
-git clone https://github.com/Senku24/as-i-like.git ~/.agents/skills/as-i-like
+gh skill install Senku24/as-i-like as-i-like
+```
+
+Gemini CLI:
+
+```bash
+gemini extensions install https://github.com/Senku24/as-i-like
 ```
 
 ## Use
@@ -40,8 +46,8 @@ The skill is opt-in: use that phrase or call the skill by name. Ordinary request
 
 | Path | Purpose |
 |---|---|
-| `SKILL.md` | The workflow |
-| `references/project-documents.md` | Templates for the project documents |
-| `agents/openai.yaml` | Display metadata for OpenAI hosts |
-| `assets/icon.svg` | Icon |
+| `skills/as-i-like/SKILL.md` | The workflow |
+| `skills/as-i-like/references/project-documents.md` | Templates for the project documents |
+| `skills/as-i-like/agents/openai.yaml` | Display metadata for OpenAI hosts |
+| `skills/as-i-like/assets/icon.svg` | Icon |
 | `LICENSE` | MIT |

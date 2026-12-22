@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "as-i-like",
+  "version": "1.0.0",
+  "description": "Opt-in, plan-first, design-led workflow for building software with AI agents, with approval gates.",
+  "author": {
+    "name": "Nixon Paul",
+    "url": "https://github.com/Senku24"
+  },
+  "homepage": "https://github.com/Senku24/as-i-like",
+  "repository": "https://github.com/Senku24/as-i-like",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "workflow",
+    "planning",
+    "design"
+  ]
+}
